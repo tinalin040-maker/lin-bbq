@@ -6,3 +6,6 @@
 
 # Local Netlify folder
 .netlify
+
+# GA4 service account credentials (secret, never commit)
+credentials/
